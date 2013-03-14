@@ -16,7 +16,7 @@ The requirements for ExtPlane-Panel are as follows:
 sudo apt-get install git build-essential libqt4-dev qtmobility-dev
 
 # 2: Download source code from GitHub
-git clone https://github.com/dankrusi/XPlaneSDK.git
+git clone https://github.com/dankrusi/XPlaneSDK.git #TODO: not required for Panel
 git clone https://github.com/vranki/ExtPlane.git
 git clone https://github.com/vranki/ExtPlane-Panel.git
 

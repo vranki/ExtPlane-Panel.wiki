@@ -2,6 +2,8 @@
 
 # ExtPlane-Panel #
 
+![Screenshot](http://s23.postimg.org/8qox8ol97/Ext_Plane_Panel_Screenshot.png)
+
 An external, networked cockpit panel for the X-Plane flight simulator. 
 
 License: GNU GPLv3

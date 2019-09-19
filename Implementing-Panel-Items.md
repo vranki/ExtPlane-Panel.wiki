@@ -17,7 +17,7 @@ For rectangular electric gauges such as battery voltage, fuel amount etc there i
 
 ### Item Settings
 
-You'll need to do a PanelItemPropertiesDialog element and set PanelItem's propertiesDialog property to point to it. Again, see examples on how to do this.
+You'll need to do a PanelItemPropertiesDialog element with id propertiesDialog. Again, see examples on how to do this.
 
 ## Register your new item
 

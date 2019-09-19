@@ -2,7 +2,7 @@
 
 ## Create new QML file
 
-Pick a suitable name and directory for the instrument and create a new QML file (ExampleItem.qml).
+Pick a suitable name and directory for the instrument and create a new QML file.
 Add the QML file to qml.qrc resource file so it'll be compiled into the executable.
 
 ## Minimal contents
@@ -17,11 +17,12 @@ For rectangular electric gauges such as battery voltage, fuel amount etc there i
 
 ### Item Settings
 
-You'll need to do a PanelItemPropertiesDialog element with id propertiesDialog. Again, see examples on how to do this.
+Assign an array of elements to propertiesDialog.propertyItems - these will be placed in grid layout.
+Again, see examples on how to do this. There are useful widgets in panelitems/settingsui.
 
 ## Register your new item
 
-Add the item to AddItemDialog's list. You'll need the file path (without .qml), item name and short desctiption for it. After this you should be able to add your item to panel.
+Add the item to AddItemDialog's list. You'll need the file path (without .qml), item name and short description for it. After this you should be able to add your item to panel.
 
 # How to wrap existing c++ PanelItems from ExtPlane-Panel 1.x
 

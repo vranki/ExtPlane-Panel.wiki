@@ -11,7 +11,7 @@ See for example CompassBasic.qml for a minimal working panel item.
 
 You'll need to use PanelItem element as the root element. You probably also want a DataRef element to read X-Plane datarefs. Otherwise it's up to you.
 
-If it's a needle instrument, you'll probably want to use CircularGauge and/or CircularGaugeBars elements. See other examples on how to use those.
+If it's a needle instrument, you'll probably want to use CircularGauge and/or CircularGaugeBars elements. See other examples on how to use those. Use GaugeArc to draw nice colored arcs on the gauges.
 
 For rectangular electric gauges such as battery voltage, fuel amount etc there is ElectricGauge element that can be used as root element.
 

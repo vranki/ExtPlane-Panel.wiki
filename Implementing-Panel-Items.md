@@ -1,8 +1,9 @@
 # How to implement your own panel items in ExtPlane-Panel 2
 
-## Create new file
+## Create new QML file
 
 Pick a suitable name and directory for the instrument and create a new QML file (ExampleItem.qml).
+Add the QML file to qml.qrc resource file so it'll be compiled into the executable.
 
 ## Minimal contents
 
@@ -11,6 +12,8 @@ See for example CompassBasic.qml for a minimal working panel item.
 You'll need to use PanelItem element as the root element. You probably also want a DataRef element to read X-Plane datarefs. Otherwise it's up to you.
 
 If it's a needle instrument, you'll probably want to use CircularGauge and/or CircularGaugeBars elements. See other examples on how to use those.
+
+For rectangular electric gauges such as battery voltage, fuel amount etc there is ElectricGauge element that can be used as root element.
 
 ### Item Settings
 
